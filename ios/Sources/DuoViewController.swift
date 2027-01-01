@@ -63,6 +63,7 @@ final class DuoViewController: UIViewController {
         }
         ios_SetMetalLayer(Unmanaged.passUnretained(gameView.metalLayer).toOpaque())
         setenv("SDL_VIDEODRIVER", "dummy", 1)
+        setenv("SDL_JOYSTICK_MFI", "0", 1)  // controllers are read by ControllerMonitor instead
         let t = Thread {
             ios_PrepareSDL()
             var argv: [UnsafeMutablePointer<CChar>?] = [strdup("zelda3"), nil]
