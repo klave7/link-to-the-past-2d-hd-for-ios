@@ -77,3 +77,9 @@ porting/shader-test-out/
 # Local Python tool caches
 __pycache__/
 *.pyc
+
+# iOS
+ios/Frameworks/
+ios/*.xcodeproj/
+ios/build/
+*.ipa
